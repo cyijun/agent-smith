@@ -1,6 +1,6 @@
 # Agent Smith
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > 递归自相似多智能体系统 —— 通过目录隔离协议实现无冲突的并行任务分解与执行
 
@@ -314,4 +314,4 @@ created_at: 2026-03-05
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 Chen Yijun
+[MITNC-1.0](LICENSE) © 2026 Chen Yijun

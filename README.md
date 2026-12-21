@@ -1,6 +1,6 @@
 # Agent Smith
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > Recursive Self-Similar Multi-Agent System —— Conflict-free Parallel Task Decomposition and Execution through Directory Isolation Protocol
 
@@ -314,4 +314,4 @@ Issues and Pull Requests are welcome.
 
 ## License
 
-[MIT](LICENSE) © 2026 Chen Yijun
+[MITNC-1.0](LICENSE) © 2026 Chen Yijun
